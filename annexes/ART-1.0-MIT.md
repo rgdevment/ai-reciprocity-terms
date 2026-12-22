@@ -13,13 +13,12 @@ is not an OSI-approved Open Source license.
 
 ## What this is for
 
-This is not a restriction on AI. The reciprocity condition applies only
-to AI Development, and does not limit any other use of the Work, such as
-using AI as a tool with it as section 3 describes. Anyone may study the
-Work, research it, and train on it, subject to the single reciprocity
-condition in section 2: those freedoms are for everyone or for no one,
-so an Operator that builds AI from open work may not forbid its users
-from studying, researching, or training.
+This is not a restriction on AI, and it never limits people who use the
+Work or who use AI as a tool with it. Anyone may study it, research it,
+and train on it, subject to the single reciprocity condition in section
+2: those freedoms are for everyone or for no one, so an Operator that
+builds AI from open work may not forbid its users from studying,
+researching, or training.
 
 ## 1. Definitions
 
@@ -33,15 +32,9 @@ from studying, researching, or training.
 - **"AI Development"** means copying, adapting, or extracting from the
   Work in a manner requiring copyright permission in order to train,
   fine-tune, distill, research, benchmark, evaluate, or generate
-  training or evaluation data for an AI System. It does not include
-  copying, adapting, installing, linking, or running the Work solely for
-  a general-purpose software function, such as logging, editing,
-  building, testing ordinary code, or networking, rather than as
-  material for those activities or as software that does machine
-  learning, evaluation, or the preparation or generation of data for
-  them. It also includes retaining, copying, adapting, or distributing
-  model weights or datasets to the extent they contain or reproduce
-  protectable expression from the Work.
+  training or evaluation data for an AI System. It includes retaining,
+  copying, adapting, or distributing model weights or datasets to the
+  extent they contain or reproduce protectable expression from the Work.
 - **"Operator"** means any person or legal entity that carries out AI
   Development (directly or through a contractor or third party acting on
   its behalf or for its benefit), together with every entity that
@@ -77,36 +70,33 @@ b) **By any means.** It makes no difference whether that restriction is
    or account policies, pricing that charges more for those activities
    than for other use of comparable volume, suspending, throttling, or
    refusing access because of those activities, technical measures that
-   block or impair them on the access or outputs provided, or any other
-   means — nor whether it is imposed by the Operator or by anyone it
-   authorizes or supplies to provide the AI System (other than an
+   block or impair them on the access or outputs provided, including by
+   training, configuring, or routing the AI System to do so, or any
+   other means — nor whether it is imposed by the Operator or by anyone
+   it authorizes or supplies to provide the AI System (other than an
    unrelated third party using weights or datasets the Operator has made
-   publicly available without such restrictions). Training, routing, or
-   configuring the AI System to refuse, withhold, limit, or degrade
-   outputs, assistance, or capabilities because of, or in order to
-   impede, those activities is such a restriction.
+   publicly available without such restrictions).
 
 c) **What does not break symmetry.** These terms do not require
-   publishing model weights or internal infrastructure, nor any minimum
-   capability: being small, specialized, or mistaken does not by itself
-   break symmetry. Neutral safeguards that apply regardless of the
-   activities in section 2(a) do not break symmetry — such as general
-   rate limits, security and authentication measures, privacy filters,
-   and bans on conduct that is unlawful independently of the Operator's
-   own terms — provided they are neither designed to defeat nor applied
-   because of those activities. Nor do duties an Operator places on its
-   own personnel, or on contractors using the AI System solely on its
-   behalf; nor do conditions in the license of weights or datasets it
-   has made publicly available that require attribution, keeping
-   notices, or sharing what is derived from them under the same license
-   or with its source, provided that license leaves every recipient free
-   to carry out the activities in section 2(a). A general ban on
-   commercial use or on redistribution is not a neutral safeguard to the
-   extent it reaches those activities. For all of section 2, however, a
-   ban on commercial use is disregarded for as long as the Operator
-   itself neither makes nor authorizes any commercial use (use primarily
-   intended for commercial advantage or monetary compensation) of the AI
-   System or of any AI System derived from it.
+   publishing model weights or internal infrastructure. Neutral
+   safeguards that apply regardless of the activities in section 2(a) do
+   not break symmetry — such as general rate limits, security and
+   authentication measures, privacy filters, and bans on conduct that is
+   unlawful independently of the Operator's own terms — provided they
+   are neither designed to defeat nor applied because of those
+   activities. Nor do duties an Operator places on its own personnel, or
+   on contractors using the AI System solely on its behalf; nor do
+   conditions in the license of weights or datasets it has made publicly
+   available that require attribution, keeping notices, or sharing what
+   is derived from them under the same license or with its source,
+   provided that license leaves every recipient free to carry out the
+   activities in section 2(a). A general ban on commercial use or on
+   redistribution is not a neutral safeguard to the extent it reaches
+   those activities. For all of section 2, however, a ban on commercial
+   use is disregarded for as long as the Operator itself neither makes
+   nor authorizes any commercial use (use primarily intended for
+   commercial advantage or monetary compensation) of the AI System or of
+   any AI System derived from it.
 
 ## 3. What stays free
 
@@ -149,9 +139,8 @@ portion of the Work. No one may distribute or sublicense the Work free
 of them. As an exception, when you combine the Work with another work
 licensed under version 3 (or any later version) of the GNU Affero
 General Public License such as to form a larger work, and not a mere
-aggregate, you may convey that larger work as a whole under that
-license, free of these terms. Keep the notices the base license
-requires, and state that these terms do not apply to that larger work.
+aggregate, you may convey that larger work as a whole under that license
+alone, while keeping the notices the base license requires.
 
 ---
 

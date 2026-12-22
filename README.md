@@ -16,6 +16,18 @@ ART is a small file that answers: then let it be mutual. Open to everyone or clo
 
 And yes, the name is on purpose. Art is something you share so that others can make their own.
 
+## The goal
+
+**We are not trying to stop artificial intelligence from learning from us. We are trying to stop those who learn from us from forbidding us to learn from them.**
+
+ART asks the provider to change its conduct, not the user to change tools.
+
+> **TL;DR**
+>
+> - **You use the code:** nothing changes. Use any tool, AI included.
+> - **You train AI on it, under MIT, BSD, or ISC:** go ahead, but do not forbid your users to study, research, or train with yours.
+> - **You train AI on it, under AGPL or GPL:** go ahead, but if your model is based on it and you share it, it stays open. Under AGPL, also if you serve it.
+
 ## Annexes
 
 | Your license | Annex | What it does |
@@ -51,10 +63,10 @@ curl -fsSL https://rgment.dev/art/mit -o ART.md
 ### 2. Link it in the license section of your `README.md`
 
 ```markdown
-AI reciprocity (training, research, and study): see [ART.md](ART.md), adopted by <owner>.
+AI reciprocity (training, research, and study): see [ART.md](ART.md).
 ```
 
-In an AGPL or GPL fork, `ART.md` speaks only for the parts of those who adopted it. To adopt it for your own work too, add your name to that line.
+In an AGPL or GPL fork, `ART.md` speaks only for the parts of those who adopted it. To adopt it for your own work too, say so next to that link.
 
 **Using AGPL-3.0 or GPL-3.0? You are done.** Leave `LICENSE` and your SPDX identifier unchanged. GitHub will keep recognizing your license.
 
@@ -80,6 +92,6 @@ Then:
 
    > GitHub will show **View license** instead of the name of your license. That is intentional: the reciprocity condition makes it a custom, source-available license, not OSI open source.
 
-   In a fork, keep `ART.md` and the existing notices. To adopt it for your own work too, add your own copyright line with the same notice, and your name to the line from step 2.
+   In a fork, keep `ART.md` and the existing notices. To adopt it for your own work too, add your own copyright line with the same notice.
 
-2. If your project has package metadata (npm, crates.io, PyPI), set its license field to `<base> AND LicenseRef-ART-1.0`, for example `MIT AND LicenseRef-ART-1.0`, and include `ART.md` in the packages you publish. npm shows a warning for `LicenseRef`; that is expected. Update per-file SPDX headers the same way, except in files that belong to someone else. Earlier releases keep the license they were published under.
+2. If your project has package metadata (npm, crates.io, PyPI), set its license field to `<base> AND LicenseRef-ART-1.0`, for example `MIT AND LicenseRef-ART-1.0`, and include `ART.md` in the packages you publish. npm shows a warning for `LicenseRef`; that is expected. If you use per-file SPDX headers, update yours the same way. Earlier releases keep the license they were published under.
