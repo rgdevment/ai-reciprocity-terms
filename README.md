@@ -26,50 +26,56 @@ And yes, the name is on purpose. Art is something you share so that others can m
 
 ## Adopt it
 
-The annex goes in the root of your repository as `ART.md`, unchanged. Run the command for your license there, or copy the file by hand (in Windows PowerShell, write `curl.exe`).
+### 1. Download `ART.md` into the root of your repository
 
-### AGPL-3.0
+Run the command for your license (in Windows PowerShell 5.1, write `curl.exe`), and keep the file unchanged:
+
+#### AGPL-3.0
 
 ```bash
 curl -fsSL https://rgment.dev/art/agpl -o ART.md
 ```
 
-### GPL-3.0
+#### GPL-3.0
 
 ```bash
 curl -fsSL https://rgment.dev/art/gpl -o ART.md
 ```
 
-With AGPL-3.0 and GPL-3.0, leave `LICENSE` and your SPDX identifier unchanged.
-
-### MIT, BSD, and ISC
+#### MIT, BSD (2-Clause or 3-Clause), and ISC
 
 ```bash
 curl -fsSL https://rgment.dev/art/mit -o ART.md
 ```
 
-This creates a custom, source-available license, not OSI open source. It needs three more things:
-
-1. In `LICENSE`, extend your copyright line and add the line below it:
-
-   ```text
-   Copyright (c) <year> <owner>. Subject to the AI Reciprocity Terms 1.0 (LicenseRef-ART-1.0) in ART.md.
-   These terms supplement the license below and make it a custom, source-available license.
-   ```
-
-2. In package metadata, use `<base> AND LicenseRef-ART-1.0`, for example `MIT AND LicenseRef-ART-1.0`.
-3. In published packages, include `ART.md`.
-
-Before you do:
-
-- Get the agreement of anyone else who holds copyright in the project.
-- Do not offer another license next to it: with `MIT OR Apache-2.0`, anyone could pick the other one.
-- AGPL-3.0 projects can include your code; GPL-only projects cannot.
-
-### In every case
-
-Add this line to the license section of your README:
+### 2. Link it in the license section of your `README.md`
 
 ```markdown
 AI reciprocity (training, research, and study): see [ART.md](ART.md).
 ```
+
+**Using AGPL-3.0 or GPL-3.0? You are done.** Leave `LICENSE` and your SPDX identifier unchanged. GitHub will keep recognizing your license.
+
+### 3. Extra step for MIT, BSD, and ISC
+
+On their own, MIT, BSD, and ISC allow almost any use, so `LICENSE` itself has to say that `ART.md` applies.
+
+Before you start:
+
+- Get the agreement of any other copyright holders in the project.
+- Do not dual-license: with `MIT OR Apache-2.0`, an operator can simply pick Apache-2.0.
+- AGPL-3.0 projects can include your code. Projects under the GPL alone cannot.
+
+Then:
+
+1. In `LICENSE`, extend your copyright line and add the notice right below it:
+
+   ```text
+   Copyright (c) <year> <owner>. Subject to AI Reciprocity Terms 1.0 in ART.md.
+   These terms (LicenseRef-ART-1.0) supplement the license below and make it a
+   custom, source-available license.
+   ```
+
+   > GitHub will show **View license** instead of the name of your license. That is intentional: the reciprocity condition makes it a custom, source-available license, not OSI open source.
+
+2. Only if you publish packages (npm, crates.io, PyPI): set the license field to `<base> AND LicenseRef-ART-1.0`, for example `MIT AND LicenseRef-ART-1.0`, and include `ART.md` in the package.
