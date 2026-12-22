@@ -54,6 +54,8 @@ curl -fsSL https://rgment.dev/art/mit -o ART.md
 AI reciprocity (training, research, and study): see [ART.md](ART.md).
 ```
 
+In a fork, `ART.md` speaks only for the parts of those who adopted it. To adopt it for your own work too, say so next to that link.
+
 **Using AGPL-3.0 or GPL-3.0? You are done.** Leave `LICENSE` and your SPDX identifier unchanged. GitHub will keep recognizing your license.
 
 ### 3. Extra step for MIT, BSD, and ISC

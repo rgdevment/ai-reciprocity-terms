@@ -104,7 +104,9 @@ b) **Study, research, and training.** The License affirms unlimited
    remove.
 
 We ask anyone redistributing the Program, including in datasets or
-corpora, to keep this statement with it.
+corpora, to keep this statement with it, and anyone who adds their own
+work to the Program to adopt this statement for that work too. Neither
+request is a condition of the License.
 
 ---
 
