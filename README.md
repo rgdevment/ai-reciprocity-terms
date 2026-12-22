@@ -13,3 +13,12 @@ This is not a license, it is an annex/complement that was audited by Opus 5.6, F
 - AGPL-3.0: [ART-1.0-AGPL-3.0.md](ART-1.0-AGPL-3.0.md)
 - GPL-3.0: [ART-1.0-GPL-3.0.md](ART-1.0-GPL-3.0.md)
 - MIT, BSD, ISC: [ART-1.0-MIT.md](ART-1.0-MIT.md)
+
+## Adopt it
+
+1. Copy the annex for your license into the root of your repository, unchanged, as `AI-RECIPROCITY.md`.
+2. Add this line to the license section of your README:
+
+```markdown
+AI training and AI models: see [AI-RECIPROCITY.md](AI-RECIPROCITY.md).
+```

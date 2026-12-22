@@ -4,70 +4,65 @@ Identifier: `LicenseRef-ART-1.0-MIT`
 
 This Work is licensed under the base license specified in LICENSE, which
 is the MIT, BSD 2-Clause, BSD 3-Clause, or ISC license, supplemented by
-the following additional terms. Where a conflict exists
-between these additional terms and the base license, these additional
-terms govern the use of this Work by AI Systems and their Operators.
+these terms. Where they conflict with the base license, these terms
+govern the use of the Work for Training.
 
 Note: adding these terms creates a custom, source-available license. It
 is not an OSI-approved Open Source license.
 
+## What this is for
+
+This is not a restriction on AI, and it never limits the users of the
+Work. Anyone may train on the Work. These terms set one condition of
+reciprocity for those who do: for everyone or for no one.
+
 ## 1. Definitions
 
-- **"Work"** means the copyrightable software, source code,
-  documentation, schemas, datasets, metadata, and generated outputs
-  included in this repository.
-- **"AI System"** means any artificial intelligence, machine learning,
-  large language model, or automated reasoning system, including its
-  weights, training pipelines, evaluation harnesses, and hosted APIs.
-- **"Operator"** means any legal entity or organization that develops,
-  trains, fine-tunes, distills, hosts, or commercially provides an AI
+- **"Work"** means the copyrightable material to which these terms are
+  attached, in whole or in part.
+- **"AI System"** means a machine learning model and the products and
+  services that give access to it.
+- **"Training"** means training, fine-tuning, or distilling an AI
   System.
-- **"Individual Contributor"** means a human developer, researcher, or
-  user interacting with the Work through an AI System solely as a local
-  or personal coding, reading, debugging, or documentation assistant.
+- **"Operator"** means any person or legal entity that carries out
+  Training, together with every entity that controls it, is controlled
+  by it, or is under common control with it.
 
-## 2. Prohibition on Asymmetric AI Training and Evaluation
+## 2. The reciprocity condition
 
-An Operator is prohibited from using this Work, directly or indirectly,
-for training, fine-tuning, distillation, automated dataset aggregation,
-or internal model evaluation or benchmarking, UNLESS **both** of the
-following conditions are continuously met:
+An Operator may use the Work for Training, provided that it is
+symmetric for as long as it does so or provides an AI System that
+results from that Training.
 
-a) **Reciprocity (open weights and code).** The resulting model weights,
-   the modifications to this Work, and the minimal documentation
-   required to reproduce the model's use of this Work are made publicly
-   available under terms at least as permissive and reciprocal as this
-   license.
+a) **For everyone or for no one.** An Operator is symmetric when it does
+   not forbid its users a use of its AI Systems that it allows itself.
+   This covers, in particular, using them for AI research, for training
+   or developing other models, for benchmarking and evaluation, and for
+   safety auditing.
 
-b) **Symmetry of use (no research asymmetry).** The Operator does not
-   impose, through its terms of service, licensing agreements, account
-   policies, or technical controls, any restriction specifically aimed
-   at prohibiting or obstructing third parties, independent researchers,
-   or developers from conducting AI research, safety auditing,
-   benchmarking, or competitive evaluation using its AI System.
-   Standard, content-neutral safeguards (such as rate limits, anti-abuse
-   measures, or prohibitions against illegal activity) do not violate
-   this condition.
+b) **By any means.** It makes no difference whether the Operator forbids
+   that use through terms of service, license agreements, account
+   policies, or technical measures.
 
-## 3. Safe Harbor for Individual Contributors
+c) **What does not break symmetry.** A limit that the Operator also
+   observes itself. And safeguards that apply regardless of those
+   purposes, such as rate limits, security measures, and bans on
+   unlawful conduct.
 
-Nothing in Section 2 restricts an Individual Contributor from using any
-AI System (including proprietary or closed-weight assistants) to read,
-understand, debug, refactor, document, or author contributions to this
-Work, provided that:
+## 3. What stays free
 
-- the interaction is initiated by a human for individual assistance or
-  for preparing a contribution to this repository; and
-- any contribution submitted to this repository is licensed back under
-  these same terms.
+Using an AI system as a tool to read, search, debug, document, or change
+the Work is not Training. These terms bind only Operators, and only as
+to Training. Everyone else, and every other use, has the base license
+unchanged.
 
-This Safe Harbor protects the human contributor from license
-termination. It does not grant the AI System's Operator a license to
-retain, train on, or evaluate using this Work unless Section 2 is
-satisfied.
+## 4. If the condition is not met
 
-## 4. Termination
+An Operator that is not symmetric has no permission to use the Work for
+Training. Its other rights under the base license are unaffected, and
+its permission to train returns from the moment it becomes symmetric.
 
-Any Operator that violates Section 2 automatically loses all rights
-granted under this license with respect to the Work. Rights are restored
-only upon full and verifiable compliance with Section 2.
+## 5. These terms travel with the Work
+
+These terms apply to every copy of the Work, in whole or in part. No one
+may distribute or sublicense the Work free of them.
