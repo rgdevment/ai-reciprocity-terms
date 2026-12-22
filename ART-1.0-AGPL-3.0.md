@@ -102,6 +102,12 @@ corpora, to keep this statement with it.
 
 ---
 
-Copyright (C) 2026 rgment-dev. Everyone is permitted to copy and
-distribute verbatim copies of this document, under any file name, but
-changing it is not allowed. This document is not legal advice.
+This notice covers only the text of this document, not the Program that
+adopts it. The text is dedicated to the public domain under CC0 1.0:
+anyone may copy, adapt, and share it. If you adapt it, please credit the
+original and give your version another name, so that "ART 1.0" always
+means the same text.
+
+Original text: https://rgment.dev/art
+
+This document is not legal advice.
