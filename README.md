@@ -6,6 +6,16 @@ It is not about punishing users or forcing them to join an idealism, it is about
 
 This is an annex/complement to your license, not a standalone license. It was audited by Opus 5.6, Fable 5.3, Gemini Neon, Gemini Carbon, Sol, Astra, Grok and Gemma 4 abliterated on December 21, 2026, on the summer solstice, during the longest night of the year.
 
+## In plain words
+
+You share your code so others can learn from it. An AI learns from it too, and that is fine. That is what sharing is for.
+
+The trouble starts when whoever built that AI turns around and says: you may not learn from ours. No research, no training. Meanwhile, they keep doing both, with what they learned from you.
+
+ART is a small file that answers: then let it be mutual. Open to everyone or closed to everyone, themselves included. It names no one and asks for no money. It only asks that the door work both ways.
+
+And yes, the name is on purpose. Art is something you share so that others can make their own.
+
 ## Annexes
 
 | Your license | Annex | What it does |
