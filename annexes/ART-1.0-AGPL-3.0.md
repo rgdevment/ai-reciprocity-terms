@@ -9,8 +9,8 @@ the Program in which we hold copyright, it states how we, the copyright
 holders who adopted it, read the License for AI models, and records our
 statutory text-and-data-mining reservation outside it. Nothing here
 limits any right under the License, grants any extra permission, or
-waives any right or claim we hold; where this statement is narrower than
-the License, the License controls.
+waives any right or claim we hold; where this statement differs from the
+License, the License controls.
 
 ## What this is for
 
@@ -85,9 +85,11 @@ a) **Using AI as a tool.** Using an AI system as a tool at inference
    expression from the Program is a covered work under sections 0 and 2
    of the License.
 
-b) **Study, research, and training.** The License lets anyone run and
-   study the Program for any purpose, and modify it to build works based
-   on it. Whoever receives a model based on the Program — whether
+b) **Study, research, and training.** The License affirms unlimited
+   permission to run the unmodified Program and, in its section 2, lets
+   anyone, without conditions, make and run covered works they do not
+   convey. So, on those terms, anyone may study it, research it, and
+   train on it. Whoever receives a model based on the Program — whether
    conveyed under sections 5 and 6 or obtained as Corresponding Source
    by a remote user under section 13 — receives it under the License
    with those same rights. Section 10 forbids imposing further
@@ -95,7 +97,11 @@ b) **Study, research, and training.** The License lets anyone run and
    anti-circumvention power against exercising them. We read that as
    covering terms or technical locks that forbid recipients from
    studying, researching, training or developing models from,
-   evaluating, benchmarking, or auditing that model.
+   evaluating, benchmarking, or auditing that model. A non-permissive
+   term attached to that model beyond those section 7 allows, such as a
+   ban on publishing the results of evaluating, benchmarking, or
+   auditing it, is likewise a further restriction that recipients may
+   remove.
 
 We ask anyone redistributing the Program, including in datasets or
 corpora, to keep this statement with it.

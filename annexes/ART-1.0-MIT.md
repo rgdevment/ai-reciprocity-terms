@@ -91,7 +91,11 @@ c) **What does not break symmetry.** These terms do not require
    provided that license leaves every recipient free to carry out the
    activities in section 2(a). A general ban on commercial use or on
    redistribution is not a neutral safeguard to the extent it reaches
-   those activities.
+   those activities. For all of section 2, however, a ban on commercial
+   use is disregarded for as long as the Operator itself neither makes
+   nor authorizes any commercial use (use primarily intended for
+   commercial advantage or monetary compensation) of the AI System or of
+   any AI System derived from it.
 
 ## 3. What stays free
 
@@ -134,8 +138,7 @@ portion of the Work. No one may distribute or sublicense the Work free
 of them. As an exception, you may combine the Work with, or include it
 in, another work licensed under version 3 (or any later version) of the
 GNU Affero General Public License and convey the combined work under the
-terms of that license alone. This exception is not available to an
-Operator, or to anyone acting for it, to avoid section 2.
+terms of that license alone.
 
 ---
 
