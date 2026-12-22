@@ -104,11 +104,14 @@ corpora, to keep this statement with it.
 
 ---
 
+Copyright (C) 2026 The AI Reciprocity Terms Authors
+
 This notice covers only the text of this document, not the Program that
-adopts it. The text is dedicated to the public domain under CC0 1.0:
-anyone may copy, adapt, and share it. If you adapt it, please credit the
-original and give your version another name, so that "ART 1.0" always
-means the same text.
+adopts it. Anyone may copy and distribute it unchanged, in any medium
+and under any file name. Anyone may also change it and distribute the
+result, as long as the name and identifier of the new version do not
+include "ART" or "AI Reciprocity Terms", and it says: "Based on AI
+Reciprocity Terms 1.0, with changes." These permissions are irrevocable.
 
 Original text: https://rgment.dev/art
 
