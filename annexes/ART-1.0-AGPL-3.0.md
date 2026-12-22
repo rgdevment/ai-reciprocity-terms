@@ -7,9 +7,9 @@ License and was not written, reviewed, or endorsed by its publisher.
 It adds no condition and no permission to the License. For the parts of
 the Program in which we hold copyright, it states how we, the copyright
 holders who adopted it, read the License for AI models, and records our
-statutory text-and-data-mining reservation outside the License. Nothing
-here limits any right under the License, grants any extra permission, or
-waives any right or claim we hold; where our reading differs from the
+statutory text-and-data-mining reservation outside it. Nothing here
+limits any right under the License, grants any extra permission, or
+waives any right or claim we hold; where this statement differs from the
 License, the License controls.
 
 ## What this is for
@@ -24,12 +24,12 @@ to study, research, and train.
 ## 1. How we read the License for AI models
 
 This reading applies only where an act requires copyright permission.
-Where applicable law provides a statutory text-and-data-mining exception
-that applies unless reserved by the rightholder (such as Article 4 of
-Directive (EU) 2019/790), we expressly reserve our rights under that
-provision so that training on the Program is governed by the License
-rather than exempt from it; this limits no right the License grants,
-including private use under section 2 of the License.
+Where applicable law grants a statutory text-and-data-mining exception
+only unless reserved by the rightholder (such as Article 4 of Directive
+(EU) 2019/790), we expressly reserve our rights under that provision so
+that training on the Program is governed by the License rather than
+exempt from it; this limits no right the License grants, including
+private use under section 2 of the License.
 
 a) **Training.** Where training, fine-tuning, or distilling a model on
    the Program copies from or adapts it in a fashion requiring copyright
@@ -41,23 +41,19 @@ a) **Training.** Where training, fine-tuning, or distilling a model on
    — including by fine-tuning, distillation, merging, quantization, or
    adapters — is one too.
 
-b) **Sharing.** Subject to section 2 of the License, whoever conveys
-   such a model, including by offering its weights for download, must
-   license it as a whole under section 5 and provide its Corresponding
-   Source under section 6.
+b) **Sharing.** Whoever conveys such a model, including by offering its
+   weights for download, must license it as a whole under section 5 of
+   the License and provide its Corresponding Source under section 6.
 
-c) **Serving.** Whoever modifies the Program as described in (a), or
-   combines a covered model with other software such as to form a larger
-   program, must have that modified version, if it supports remote
-   interaction, prominently offer its Corresponding Source to all users
-   interacting with it remotely, as section 13 of the License requires.
-   In our reading, a version supports remote interaction when it is
-   designed or adapted to answer remote users' requests through an API,
-   a chat interface, or another service, even when another component
-   handles the network connection or someone else operates it.
-   Independently, where a remotely served model transmits copies or
-   protectable expression of a covered work to users in its outputs,
-   that transmission is conveying and must comply with the License.
+c) **Serving.** Whoever modifies the Program in this way — including by
+   training a model on it, or by adapting a covered model to support
+   remote interaction — must have that modified version prominently
+   offer its Corresponding Source to all users interacting with it
+   remotely (directly or through an API, a chat interface, or another
+   service), whoever operates it, as section 13 of the License requires.
+   Independently, where any remotely served model transmits copies or
+   protectable expression of a covered work in its outputs, that
+   transmission is conveying and must comply with the License.
 
 d) **Source.** In our reading, the preferred form for modifying a model
    includes at least what its developer uses to modify it: the weights
@@ -67,8 +63,8 @@ d) **Source.** In our reading, the preferred form for modifying a model
    is included.
 
 e) **No one is exempt.** The License makes no exception for AI models.
-   Under this reading, a model based on the Program that is conveyed, or
-   served as described in (c), cannot be kept closed, whoever makes it.
+   Under this reading, a model based on the Program that is conveyed or
+   served cannot be kept closed, whoever makes it.
 
 f) **Private use.** Section 2 of the License permits making, running,
    and propagating covered works that are not conveyed, without
@@ -107,10 +103,10 @@ b) **Study, research, and training.** The License affirms unlimited
    auditing it, is likewise a further restriction that recipients may
    remove.
 
-We ask anyone redistributing the Program, including in datasets or
-corpora, to keep this statement with it, and anyone who adds their own
-work to the Program to adopt this statement for that work too, with a
-notice that says so. Neither request is a condition of the License.
+We ask anyone redistributing the Program, including in forks, datasets,
+or corpora, to keep this statement with it, and anyone who adds their
+own work to the Program to adopt this statement for that work too, with
+a notice that says so. Neither request is a condition of the License.
 
 ---
 
