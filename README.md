@@ -51,8 +51,10 @@ curl -fsSL https://rgment.dev/art/mit -o ART.md
 ### 2. Link it in the license section of your `README.md`
 
 ```markdown
-AI reciprocity (training, research, and study): see [ART.md](ART.md).
+AI reciprocity (training, research, and study): see [ART.md](ART.md), adopted by <owner>.
 ```
+
+In an AGPL or GPL fork, `ART.md` speaks only for the parts of those who adopted it. To adopt it for your own work too, add your name to that line.
 
 **Using AGPL-3.0 or GPL-3.0? You are done.** Leave `LICENSE` and your SPDX identifier unchanged. GitHub will keep recognizing your license.
 
@@ -62,7 +64,7 @@ On their own, MIT, BSD, and ISC allow almost any use, so `LICENSE` itself has to
 
 Before you start:
 
-- Get the agreement of any other copyright holders in the project.
+- Get the agreement of any other copyright holders whose work ART will cover. Third-party files keep their own license.
 - Do not dual-license: with `MIT OR Apache-2.0`, an operator can simply pick Apache-2.0.
 - AGPL-3.0 projects can include your code. Projects under the GPL alone cannot.
 
@@ -78,4 +80,6 @@ Then:
 
    > GitHub will show **View license** instead of the name of your license. That is intentional: the reciprocity condition makes it a custom, source-available license, not OSI open source.
 
-2. If your project has package metadata (npm, crates.io, PyPI), set its license field to `<base> AND LicenseRef-ART-1.0`, for example `MIT AND LicenseRef-ART-1.0`, and include `ART.md` in the packages you publish. npm shows a warning for `LicenseRef`; that is expected.
+   In a fork, keep `ART.md` and the existing notices. To adopt it for your own work too, add your own copyright line with the same notice, and your name to the line from step 2.
+
+2. If your project has package metadata (npm, crates.io, PyPI), set its license field to `<base> AND LicenseRef-ART-1.0`, for example `MIT AND LicenseRef-ART-1.0`, and include `ART.md` in the packages you publish. npm shows a warning for `LicenseRef`; that is expected. Update per-file SPDX headers the same way, except in files that belong to someone else. Earlier releases keep the license they were published under.

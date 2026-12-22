@@ -7,9 +7,9 @@ and was not written, reviewed, or endorsed by its publisher.
 It adds no condition and no permission to the License. For the parts of
 the Program in which we hold copyright, it states how we, the copyright
 holders who adopted it, read the License for AI models, and records our
-statutory text-and-data-mining reservation outside it. Nothing here
-limits any right under the License, grants any extra permission, or
-waives any right or claim we hold; where this statement differs from the
+statutory text-and-data-mining reservation outside the License. Nothing
+here limits any right under the License, grants any extra permission, or
+waives any right or claim we hold; where our reading differs from the
 License, the License controls.
 
 ## What this is for
@@ -24,12 +24,12 @@ train.
 ## 1. How we read the License for AI models
 
 This reading applies only where an act requires copyright permission.
-Where applicable law grants a statutory text-and-data-mining exception
-only unless reserved by the rightholder (such as Article 4 of Directive
-(EU) 2019/790), we expressly reserve our rights under that provision so
-that training on the Program is governed by the License rather than
-exempt from it; this limits no right the License grants, including
-private use under section 2 of the License.
+Where applicable law provides a statutory text-and-data-mining exception
+that applies unless reserved by the rightholder (such as Article 4 of
+Directive (EU) 2019/790), we expressly reserve our rights under that
+provision so that training on the Program is governed by the License
+rather than exempt from it; this limits no right the License grants,
+including private use under section 2 of the License.
 
 a) **Training.** Where training, fine-tuning, or distilling a model on
    the Program copies from or adapts it in a fashion requiring copyright
@@ -41,9 +41,10 @@ a) **Training.** Where training, fine-tuning, or distilling a model on
    — including by fine-tuning, distillation, merging, quantization, or
    adapters — is one too.
 
-b) **Sharing.** Whoever conveys such a model, including by offering its
-   weights for download, must license it as a whole under section 5 of
-   the License and provide its Corresponding Source under section 6.
+b) **Sharing.** Subject to section 2 of the License, whoever conveys
+   such a model, including by offering its weights for download, must
+   license it as a whole under section 5 and provide its Corresponding
+   Source under section 6.
 
 c) **Serving.** The License has no remote-interaction clause. Under
    section 0, mere interaction with a user through a computer network,
@@ -100,7 +101,9 @@ b) **Study, research, and training.** The License affirms unlimited
    restriction that recipients may remove.
 
 We ask anyone redistributing the Program, including in datasets or
-corpora, to keep this statement with it.
+corpora, to keep this statement with it, and anyone who adds their own
+work to the Program to adopt this statement for that work too, with a
+notice that says so. Neither request is a condition of the License.
 
 ---
 
