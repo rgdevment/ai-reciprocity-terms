@@ -114,9 +114,9 @@ This notice covers only the text of this document, not the Program that
 adopts it. Anyone may copy and distribute it unchanged, in any medium
 and under any file name. Anyone may also change it and distribute the
 result, as long as the name and identifier of the new version do not
-include "ART" or "AI Reciprocity Terms", and it says: "Based on AI
-Reciprocity Terms 1.0, with changes." These permissions are irrevocable.
-The text is provided "as is", without warranty of any kind.
+include "ART" or "AI Reciprocity Terms". If you do, please mention that
+it is based on AI Reciprocity Terms 1.0. These permissions are
+irrevocable. The text is provided "as is", without warranty of any kind.
 
 Original text: https://rgment.dev/art
 
