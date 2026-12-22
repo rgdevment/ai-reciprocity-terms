@@ -58,11 +58,12 @@ a) **For everyone or for no one.** An Operator that builds, evaluates,
    or improves AI from open work may not deny its users the AI
    activities listed here. An Operator is symmetric as to an AI System
    when, in users' use of the access and outputs it provides, it does
-   not forbid — or require prior approval for — studying the AI System,
-   conducting AI research, training, fine-tuning, distilling, or
-   developing other models (including competing ones), benchmarking and
-   evaluation, safety auditing, or publishing the results of those
-   activities.
+   not forbid — or require prior approval for — studying the AI System;
+   conducting AI research; training, fine-tuning, distilling, or
+   developing other models (including competing ones); benchmarking and
+   evaluation; safety auditing; or publishing, using, offering, or
+   distributing the results of those activities, including the models
+   and datasets they produce.
 
 b) **By any means.** It makes no difference whether that restriction is
    imposed through terms of service, license agreements, acceptable-use
@@ -83,7 +84,14 @@ c) **What does not break symmetry.** These terms do not require
    unlawful independently of the Operator's own terms — provided they
    are neither designed to defeat nor applied because of those
    activities. Nor do duties an Operator places on its own personnel, or
-   on contractors using the AI System solely on its behalf.
+   on contractors using the AI System solely on its behalf; nor do
+   conditions in the license of weights or datasets it has made publicly
+   available that require attribution, keeping notices, or sharing what
+   is derived from them under the same license or with its source,
+   provided that license leaves every recipient free to carry out the
+   activities in section 2(a). A general ban on commercial use or on
+   redistribution is not a neutral safeguard to the extent it reaches
+   those activities.
 
 ## 3. What stays free
 
