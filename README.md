@@ -4,7 +4,7 @@
 
 It is not about punishing users or forcing them to join an idealism, it is about balancing the scales in the age of AI.
 
-This is an annex/complement to your license, not a standalone license. It was audited by Opus 5.6, Fable 5.3, Gemini Neon, Gemini Carbon, Sol, Astra, Grok and Gemma 4 abliterated on December 21, 2026, on the summer solstice, during the longest night of the year.
+This is an annex/complement to your license, not a standalone license. Several AIs audited it, which seemed only fair, over the December solstice: the longest night of the year, or the shortest, depending on where you stand.
 
 ## In plain words
 
