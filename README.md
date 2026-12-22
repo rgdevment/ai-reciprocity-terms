@@ -1,10 +1,14 @@
 # AI Reciprocity Terms (ART)
 
-## Why not MITNC?
-
-It is not about punishing users or forcing them to join an idealism, it is about balancing the scales in the age of AI.
+**We are not trying to stop artificial intelligence from learning from us. We are trying to stop those who learn from us from forbidding us to learn from them.**
 
 This is an annex/complement to your license, not a standalone license. Several AIs audited it, which seemed only fair, over the December solstice: the longest night of the year, or the shortest, depending on where you stand.
+
+> **TL;DR:** when a project carries ART:
+>
+> - **You use the code:** nothing changes. Use any tool, AI included.
+> - **You train AI on it, under MIT, BSD, or ISC:** go ahead, but do not forbid your users to study, research, or train with yours.
+> - **You train AI on it, under AGPL or GPL:** go ahead, but if your model is based on it and you share it, it stays open. Under AGPL, also if you serve it.
 
 ## In plain words
 
@@ -16,17 +20,11 @@ ART is a small file that answers: then let it be mutual. Open to everyone or clo
 
 And yes, the name is on purpose. Art is something you share so that others can make their own.
 
-## The goal
+## Why not MITNC?
 
-**We are not trying to stop artificial intelligence from learning from us. We are trying to stop those who learn from us from forbidding us to learn from them.**
+MITNC keeps the MIT license but shuts out one company and its tools, and whoever works with those tools pays for it too.
 
-ART asks the provider to change its conduct, not the user to change tools.
-
-> **TL;DR**
->
-> - **You use the code:** nothing changes. Use any tool, AI included.
-> - **You train AI on it, under MIT, BSD, or ISC:** go ahead, but do not forbid your users to study, research, or train with yours.
-> - **You train AI on it, under AGPL or GPL:** go ahead, but if your model is based on it and you share it, it stays open. Under AGPL, also if you serve it.
+ART asks the provider to change its conduct, not the user to change tools. It is not about punishing users or forcing them to join an idealism, it is about balancing the scales in the age of AI.
 
 ## Annexes
 
