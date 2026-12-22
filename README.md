@@ -64,7 +64,7 @@ On their own, MIT, BSD, and ISC allow almost any use, so `LICENSE` itself has to
 
 Before you start:
 
-- Get the agreement of any other copyright holders in the project.
+- Get the agreement of any other copyright holders whose work ART will cover. Third-party files keep their own license.
 - Do not dual-license: with `MIT OR Apache-2.0`, an operator can simply pick Apache-2.0.
 - AGPL-3.0 projects can include your code. Projects under the GPL alone cannot.
 

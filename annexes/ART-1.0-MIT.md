@@ -36,12 +36,12 @@ from studying, researching, or training.
   training or evaluation data for an AI System. It does not include
   copying, adapting, installing, linking, or running the Work solely for
   a general-purpose software function, such as logging, editing,
-  building, or networking, rather than as material for those activities
-  or as software that does machine learning, evaluation, or the
-  preparation or generation of data for them. It also includes
-  retaining, copying, adapting, or distributing model weights or
-  datasets to the extent they contain or reproduce protectable
-  expression from the Work.
+  building, testing ordinary code, or networking, rather than as
+  material for those activities or as software that does machine
+  learning, evaluation, or the preparation or generation of data for
+  them. It also includes retaining, copying, adapting, or distributing
+  model weights or datasets to the extent they contain or reproduce
+  protectable expression from the Work.
 - **"Operator"** means any person or legal entity that carries out AI
   Development (directly or through a contractor or third party acting on
   its behalf or for its benefit), together with every entity that
@@ -83,8 +83,8 @@ b) **By any means.** It makes no difference whether that restriction is
    unrelated third party using weights or datasets the Operator has made
    publicly available without such restrictions). Training, routing, or
    configuring the AI System to refuse, withhold, limit, or degrade
-   outputs, assistance, or capabilities because of those activities is
-   such a restriction.
+   outputs, assistance, or capabilities because of, or in order to
+   impede, those activities is such a restriction.
 
 c) **What does not break symmetry.** These terms do not require
    publishing model weights or internal infrastructure, nor any minimum
