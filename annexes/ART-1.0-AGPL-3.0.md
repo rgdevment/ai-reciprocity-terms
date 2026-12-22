@@ -88,14 +88,14 @@ a) **Using AI as a tool.** Using an AI system as a tool at inference
 b) **Study, research, and training.** The License affirms unlimited
    permission to run the unmodified Program and, in its section 2, lets
    anyone, without conditions, make and run covered works they do not
-   convey. So, on those terms, anyone may study it, research it, and
-   train on it. Whoever receives a model based on the Program — whether
-   conveyed under sections 5 and 6 or obtained as Corresponding Source
-   by a remote user under section 13 — receives it under the License
-   with those same rights. Section 10 forbids imposing further
-   restrictions on their exercise, and section 3 waives
-   anti-circumvention power against exercising them. We read that as
-   covering terms or technical locks that forbid recipients from
+   convey. So, on those terms and subject to its section 13, anyone may
+   study it, research it, and train on it. Whoever receives a model
+   based on the Program — whether conveyed under sections 5 and 6 or
+   obtained as Corresponding Source by a remote user under section 13 —
+   receives it under the License with those same rights. Section 10
+   forbids imposing further restrictions on their exercise, and section
+   3 waives anti-circumvention power against exercising them. We read
+   that as covering terms or technical locks that forbid recipients from
    studying, researching, training or developing models from,
    evaluating, benchmarking, or auditing that model. A non-permissive
    term attached to that model beyond those section 7 allows, such as a
@@ -116,6 +116,7 @@ and under any file name. Anyone may also change it and distribute the
 result, as long as the name and identifier of the new version do not
 include "ART" or "AI Reciprocity Terms", and it says: "Based on AI
 Reciprocity Terms 1.0, with changes." These permissions are irrevocable.
+The text is provided "as is", without warranty of any kind.
 
 Original text: https://rgment.dev/art
 

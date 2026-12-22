@@ -150,6 +150,7 @@ and under any file name. Anyone may also change it and distribute the
 result, as long as the name and identifier of the new version do not
 include "ART" or "AI Reciprocity Terms", and it says: "Based on AI
 Reciprocity Terms 1.0, with changes." These permissions are irrevocable.
+The text is provided "as is", without warranty of any kind.
 
 Original text: https://rgment.dev/art
 
