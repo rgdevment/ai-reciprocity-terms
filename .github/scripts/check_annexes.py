@@ -27,7 +27,7 @@ def format_problems(path, copyright_line):
         problems.append(f"the title does not name version {version}")
     if copyright_line not in flat:
         problems.append("the copyright line is not the one in LICENSE")
-    if f'"Based on AI Reciprocity Terms {version}, with changes."' not in flat:
+    if f"based on AI Reciprocity Terms {version}. " not in flat:
         problems.append(f"the footer does not name version {version}")
     if not flat.endswith("This document is not legal advice."):
         problems.append("the footer does not end with the legal advice notice")
