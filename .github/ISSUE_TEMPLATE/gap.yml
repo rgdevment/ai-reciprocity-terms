@@ -1,0 +1,38 @@
+name: "🔎 Gap or misreading"
+description: "A way around an annex, or a sentence that says more or less than it should"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English or Spanish, whichever you prefer. Projects copy the annexes word for word, so a
+        published version never changes: a fix ships as a new version.
+  - type: dropdown
+    id: text
+    attributes:
+      label: "Which text"
+      options:
+        - "Annex for AGPL-3.0"
+        - "Annex for GPL-3.0"
+        - "Annex for MIT, BSD, and ISC"
+        - "README"
+    validations:
+      required: true
+  - type: textarea
+    id: passage
+    attributes:
+      label: "The passage"
+      description: "Paste the sentence, or name its section."
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: "What goes wrong"
+      description: "How it can be misread, used to get around the terms, or turned against a user."
+    validations:
+      required: true
+  - type: textarea
+    id: wording
+    attributes:
+      label: "How you would write it (optional)"
