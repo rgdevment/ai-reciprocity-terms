@@ -1,20 +1,27 @@
-name: "💬 Question"
-description: "Ask anything about ART, or about adopting it in your project"
+name: "💬 Question about adopting ART"
+description: "Which annex fits your project, how to add it, or what a term means"
 labels: ["question"]
 body:
   - type: markdown
     attributes:
       value: |
         English or Spanish, whichever you prefer. Answers here are not legal advice.
+  - type: dropdown
+    id: license
+    attributes:
+      label: "Your project's license"
+      options:
+        - "AGPL-3.0"
+        - "GPL-3.0"
+        - "MIT, BSD, or ISC"
+        - "Another license"
+        - "None yet"
+    validations:
+      required: true
   - type: textarea
     id: question
     attributes:
       label: "What would you like to know?"
+      description: "If your project has several licenses or copyright holders, say so: it can change the answer."
     validations:
       required: true
-  - type: input
-    id: license
-    attributes:
-      label: "Your project's license (optional)"
-      description: "When the answer may depend on it."
-      placeholder: "AGPL-3.0"
