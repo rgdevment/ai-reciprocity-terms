@@ -6,9 +6,9 @@ This is an annex/complement to your license, not a standalone license. It is abo
 
 > **TL;DR:** when a project carries ART:
 >
-> - **You use the code:** nothing changes. Use any tool, AI included.
-> - **You train AI on it, under MIT, BSD, or ISC:** go ahead, but do not forbid your users to study, research, or train with yours.
-> - **You train AI on it, under AGPL or GPL:** go ahead, but if your model is based on it and you share it, it stays open. Under AGPL, also if you serve it.
+> - **You use the project:** nothing changes. Use any tool you like, AI included.
+> - **You train an AI on it:** go ahead. Just do not forbid others to learn from yours.
+> - **It is an AGPL or GPL project:** the rule you already know applies. What you build from it and share stays open, and an AI is no exception.
 
 ## In plain words
 
