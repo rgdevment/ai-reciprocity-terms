@@ -28,7 +28,7 @@ And yes, the name is on purpose. Art is something you share so that others can m
 
 ### 1. Download `ART.md` into the root of your repository
 
-Run the command for your license (in Windows PowerShell 5.1, write `curl.exe`), and keep the file unchanged:
+Run the command for your license (in Windows PowerShell 5.1, write `curl.exe`), or copy the file by hand, and keep it unchanged:
 
 #### AGPL-3.0
 
@@ -78,4 +78,4 @@ Then:
 
    > GitHub will show **View license** instead of the name of your license. That is intentional: the reciprocity condition makes it a custom, source-available license, not OSI open source.
 
-2. Only if you publish packages (npm, crates.io, PyPI): set the license field to `<base> AND LicenseRef-ART-1.0`, for example `MIT AND LicenseRef-ART-1.0`, and include `ART.md` in the package.
+2. If your project has package metadata (npm, crates.io, PyPI), set its license field to `<base> AND LicenseRef-ART-1.0`, for example `MIT AND LicenseRef-ART-1.0`, and include `ART.md` in the packages you publish. npm shows a warning for `LicenseRef`; that is expected.

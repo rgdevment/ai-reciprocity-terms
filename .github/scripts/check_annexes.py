@@ -6,6 +6,7 @@ import sys
 from pathlib import Path
 
 NAME = re.compile(r"ART-(\d+\.\d+)-[A-Z]+(?:-\d\.\d)?\.md")
+COPYRIGHT = re.compile(r"Copyright \(C\) \d{4} The AI Reciprocity Terms Authors ")
 WIDTH = 72
 
 
@@ -13,7 +14,7 @@ def git(*args):
     return subprocess.run(["git", *args], capture_output=True, check=True).stdout
 
 
-def format_problems(path, copyright_line):
+def format_problems(path):
     name = NAME.fullmatch(path.name)
     if not name:
         return ["the name is not ART-<version>-<license>.md"], None
@@ -25,8 +26,10 @@ def format_problems(path, copyright_line):
     problems = []
     if not title.startswith(f"# AI Reciprocity Terms {version} for "):
         problems.append(f"the title does not name version {version}")
-    if copyright_line not in flat:
-        problems.append("the copyright line is not the one in LICENSE")
+    if any(named != version for named in re.findall(r"LicenseRef-ART-(\d+\.\d+)", text)):
+        problems.append(f"the identifier does not name version {version}")
+    if not COPYRIGHT.match(flat):
+        problems.append("the footer does not start with the copyright line")
     if f"based on AI Reciprocity Terms {version}. " not in flat:
         problems.append(f"the footer does not name version {version}")
     if not flat.endswith("This document is not legal advice."):
@@ -44,10 +47,9 @@ def published_changes():
 
 
 def main():
-    copyright_line = next(line for line in Path("LICENSE").read_text(encoding="utf-8").splitlines() if line.startswith("Copyright"))
     found, footers = [], {}
     for file in git("ls-files", "annexes").decode().splitlines():
-        problems, footer = format_problems(Path(file), copyright_line)
+        problems, footer = format_problems(Path(file))
         found += [(file, problem) for problem in problems]
         if footer and footers.setdefault(footer[0], footer[1]) != footer[1]:
             found.append((file, "the footer differs from the other annexes of its version"))
