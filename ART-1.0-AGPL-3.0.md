@@ -29,7 +29,7 @@ only unless reserved by the rightholder (such as Article 4 of Directive
 (EU) 2019/790), we expressly reserve our rights under that provision so
 that training on the Program is governed by the License rather than
 exempt from it; this limits no right the License grants, including
-private use under section 2.
+private use under section 2 of the License.
 
 a) **Training.** Where training, fine-tuning, or distilling a model on
    the Program copies from or adapts it in a fashion requiring copyright
@@ -68,33 +68,34 @@ e) **No one is exempt.** The License makes no exception for AI models.
 
 f) **Private use.** Section 2 of the License permits making, running,
    and propagating covered works that are not conveyed, without
-   conditions so long as the License remains in force. A model that is
-   not conveyed, and with which no user interacts remotely through a
-   computer network, carries none of these duties while the License
-   remains in force.
+   conditions so long as the licensee's license otherwise remains in
+   force. A model that is not conveyed, and with which no user interacts
+   remotely through a computer network, carries none of these duties
+   while that license remains in force; any output that is a covered
+   work remains one.
 
 ## 2. What stays free
 
 a) **Using AI as a tool.** Using an AI system as a tool at inference
    time to read, study, search, debug, document, test, or change the
-   Program is not training on it, and nothing here limits it. The
-   License applies to the result as to any other change: a version of
-   the Program modified, translated, or rewritten with an AI system is a
-   modified version, and output that reproduces protectable expression
-   from the Program is a covered work under sections 0 and 2 of the
-   License.
+   Program is not, by itself, training on it, and nothing here limits
+   it. The License applies to the result as to any other change: a
+   version of the Program modified, translated, or rewritten with an AI
+   system is a modified version, and output that reproduces protectable
+   expression from the Program is a covered work under sections 0 and 2
+   of the License.
 
 b) **Study, research, and training.** The License lets anyone run and
-   study the Program for any purpose, and modify it to build new works.
-   Whoever receives a model based on the Program — whether conveyed
-   under sections 5 and 6 or obtained as Corresponding Source by a
-   remote user under section 13 — receives it under the License with
-   those same rights. Section 10 forbids imposing further restrictions
-   on their exercise, and section 3 waives anti-circumvention power
-   against exercising them. We read that as covering terms or technical
-   locks that forbid recipients from studying, researching, training or
-   developing models from, evaluating, benchmarking, or auditing that
-   model.
+   study the Program for any purpose, and modify it to build works based
+   on it. Whoever receives a model based on the Program — whether
+   conveyed under sections 5 and 6 or obtained as Corresponding Source
+   by a remote user under section 13 — receives it under the License
+   with those same rights. Section 10 forbids imposing further
+   restrictions on their exercise, and section 3 waives
+   anti-circumvention power against exercising them. We read that as
+   covering terms or technical locks that forbid recipients from
+   studying, researching, training or developing models from,
+   evaluating, benchmarking, or auditing that model.
 
 We ask anyone redistributing the Program, including in datasets or
 corpora, to keep this statement with it.
