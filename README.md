@@ -8,9 +8,9 @@ This is an annex/complement to your license, not a standalone license. It was au
 
 ## Annexes
 
-- AGPL-3.0: [ART-1.0-AGPL-3.0.md](ART-1.0-AGPL-3.0.md)
-- GPL-3.0: [ART-1.0-GPL-3.0.md](ART-1.0-GPL-3.0.md)
-- MIT, BSD (2-Clause and 3-Clause), ISC: [ART-1.0-MIT.md](ART-1.0-MIT.md)
+- AGPL-3.0: [ART-1.0-AGPL-3.0.md](annexes/ART-1.0-AGPL-3.0.md)
+- GPL-3.0: [ART-1.0-GPL-3.0.md](annexes/ART-1.0-GPL-3.0.md)
+- MIT, BSD (2-Clause and 3-Clause), ISC: [ART-1.0-MIT.md](annexes/ART-1.0-MIT.md)
 
 ## Adopt it
 
