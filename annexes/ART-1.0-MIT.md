@@ -134,13 +134,14 @@ them.
 
 ## 5. These terms travel with the Work
 
-These terms apply to, and must accompany, every copy or substantial
-portion of the Work. No one may distribute or sublicense the Work free
-of them. As an exception, when you combine the Work with another work
-licensed under version 3 (or any later version) of the GNU Affero
-General Public License such as to form a larger work, and not a mere
-aggregate, you may convey that larger work as a whole under that license
-alone, while keeping the notices the base license requires.
+These terms apply to every copy or substantial portion of the Work and
+must accompany each such copy or portion you distribute. No one may
+distribute or sublicense the Work free of them. As an exception, when
+you combine the Work with another work licensed under version 3 (or any
+later version) of the GNU Affero General Public License such as to form
+a larger work, and not a mere aggregate, you may convey that larger work
+as a whole under that license alone, while keeping the notices the base
+license requires.
 
 ---
 
