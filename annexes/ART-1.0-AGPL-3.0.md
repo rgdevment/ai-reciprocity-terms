@@ -103,10 +103,11 @@ corpora, to keep this statement with it.
 ---
 
 This notice covers only the text of this document, not the Program that
-adopts it. The text is licensed under CC BY 4.0
-(https://creativecommons.org/licenses/by/4.0/): anyone may copy, adapt,
-and share it, as long as they credit "ART 1.0, https://rgment.dev/art"
-and say if they changed it. Keeping this notice is enough credit. If you
-change the text, please give your version another name.
+adopts it. The text is dedicated to the public domain under CC0 1.0:
+anyone may copy, adapt, and share it. If you adapt it, please credit the
+original and give your version another name, so that "ART 1.0" always
+means the same text.
+
+Original text: https://rgment.dev/art
 
 This document is not legal advice.
