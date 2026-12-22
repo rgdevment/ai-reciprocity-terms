@@ -4,44 +4,62 @@ This statement accompanies a Program licensed under version 3 of the GNU
 General Public License (the "License"). It is not part of the License
 and was not written, reviewed, or endorsed by its publisher.
 
-It adds no condition and no permission. It states how we, the copyright
-holders who adopted it, each for the parts of the Program in which we
-hold copyright, read the License for AI models. Nothing here limits or
-waives any right under the License.
+It adds no condition and no permission to the License. For the parts of
+the Program in which we hold copyright, it states how we, the copyright
+holders who adopted it, read the License for AI models, and records our
+statutory text-and-data-mining reservation outside it. Nothing here
+limits any right under the License, grants any extra permission, or
+waives any right or claim we hold; where this statement is narrower than
+the License, the License controls.
 
 ## What this is for
 
 This is not a restriction on AI, and it never limits the users of the
-Program. Anyone may use the Program with AI and train on it, as the
-License allows. It is about reciprocity in the age of AI: what is built
-from open work stays open on the same terms, for everyone or for no one.
+Program. Anyone may use AI with the Program, study it, research it, and
+train on it, as the License allows. It is about reciprocity in the age
+of AI: when conveyed, what is built from open work stays open on the
+same terms, so recipients keep the same freedom to study, research, and
+train.
 
 ## 1. How we read the License for AI models
 
 This reading applies only where an act requires copyright permission.
+Where applicable law grants a statutory text-and-data-mining exception
+only unless reserved by the rightholder (such as Article 4 of Directive
+(EU) 2019/790), we expressly reserve our rights under that provision so
+that training on the Program is governed by the License rather than
+exempt from it; this limits no right the License grants, including
+private use under section 2.
 
-a) **Training.** Training, fine-tuning, or distilling a model on the
-   Program in a fashion requiring copyright permission is to "modify"
-   it under section 0 of the License. The resulting model is a work
-   "based on" the Program, in particular where its weights retain, or
-   it can reproduce, protectable expression from the Program. A model
-   made from such a model by fine-tuning, merging, quantization, or
-   adapters is one too.
+a) **Training.** Where training, fine-tuning, or distilling a model on
+   the Program copies from or adapts it in a fashion requiring copyright
+   permission (beyond making an exact copy), that act is to "modify" the
+   Program under section 0 of the License. The resulting model is a work
+   "based on" the Program, in particular where its weights retain, or it
+   can reproduce, protectable expression from the Program. A model
+   derived from such a model in a fashion requiring copyright permission
+   — including by fine-tuning, distillation, merging, quantization, or
+   adapters — is one too.
 
 b) **Sharing.** Whoever conveys such a model, including by offering its
    weights for download, must license it as a whole under section 5 of
    the License and provide its Corresponding Source under section 6.
 
-c) **Serving.** The License has no network-use condition. Under its
+c) **Serving.** The License has no remote-interaction clause. Under
    section 0, mere interaction with a user through a computer network,
-   with no transfer of a copy, is not conveying. A model that is only
-   served over a network owes its users nothing under the License.
+   with no transfer of a copy, is not conveying. However, where a
+   remotely served model transmits copies or protectable expression of a
+   covered work to users in its outputs, that transmission is conveying
+   and must comply with the License. Projects that also want
+   network-service reciprocity when no copy is transferred should use a
+   network-copyleft license that covers remote interaction.
 
-d) **Source.** The preferred form for modifying a model is what its
-   developer uses to modify it: the weights in the form used for further
-   training, with the training code, the scripts, and the configuration.
-   Section 1 of the License alone decides how far training data is
-   included.
+d) **Source.** In our reading, the preferred form for modifying a model
+   includes at least what its developer uses to modify it: the weights
+   in the form used for further training, with the training code, the
+   scripts, and the configuration. Section 1 of the License decides what
+   else Corresponding Source requires, including how far training data
+   is included.
 
 e) **No one is exempt.** The License makes no exception for AI models.
    Under this reading, a model based on the Program that is conveyed
@@ -49,18 +67,37 @@ e) **No one is exempt.** The License makes no exception for AI models.
 
 f) **Private use.** Section 2 of the License permits making, running,
    and propagating covered works that are not conveyed, without
-   conditions. A model that is not conveyed carries none of these
-   duties.
+   conditions so long as the License remains in force. A model that is
+   not conveyed carries none of these duties while the License remains
+   in force.
 
 ## 2. What stays free
 
-a) **Using AI as a tool.** Using an AI system to read, search, debug,
-   document, or change the Program is not training on it, and nothing
-   here limits it.
+a) **Using AI as a tool.** Using an AI system as a tool at inference
+   time to read, study, search, debug, document, test, or change the
+   Program is not training on it, and nothing here limits it. The
+   License applies to the result as to any other change: a version of
+   the Program modified, translated, or rewritten with an AI system is a
+   modified version, and output that reproduces protectable expression
+   from the Program is a covered work under sections 0 and 2 of the
+   License.
 
-b) **Research.** The License lets anyone run and study the Program for
-   any purpose. Whoever receives a model based on the Program receives
-   it under the License, with the same rights as whoever made it, and
-   section 10 of the License forbids imposing further restrictions on
-   those rights. We read that as covering terms that forbid recipients
-   from researching, evaluating, benchmarking, or auditing that model.
+b) **Study, research, and training.** The License lets anyone run and
+   study the Program for any purpose, and modify it to build new works.
+   Whoever receives a model based on the Program — conveyed under
+   sections 5 and 6 — receives it under the License with those same
+   rights. Section 10 forbids imposing further restrictions on their
+   exercise, and section 3 waives anti-circumvention power against
+   exercising them. We read that as covering terms or technical locks
+   that forbid recipients from studying, researching, training or
+   developing models from, evaluating, benchmarking, or auditing that
+   model.
+
+We ask anyone redistributing the Program, including in datasets or
+corpora, to keep this statement with it.
+
+---
+
+Copyright (C) 2026 rgment-dev. Everyone is permitted to copy and
+distribute verbatim copies of this document, under any file name, but
+changing it is not allowed. This document is not legal advice.

@@ -1,70 +1,129 @@
 # AI Reciprocity Terms 1.0 for MIT-style licenses
 
-Identifier: `LicenseRef-ART-1.0-MIT`
+Identifier: `LicenseRef-ART-1.0`
 
-This Work is licensed under the base license specified in LICENSE, which
-is the MIT, BSD 2-Clause, BSD 3-Clause, or ISC license, supplemented by
-these terms. Where they conflict with the base license, these terms
-govern the use of the Work for AI Development.
+This Work is licensed under the permissive base license that accompanies
+it (MIT, BSD 2-Clause, BSD 3-Clause, or ISC), supplemented by these
+terms. Where they conflict, these terms govern. Each copyright holder
+who adopts these terms applies them to the parts of the Work in which
+they hold copyright or licensing authority.
 
 Note: adding these terms creates a custom, source-available license. It
 is not an OSI-approved Open Source license.
 
 ## What this is for
 
-This is not a restriction on AI, and it never limits the users of the
-Work. Anyone may train on the Work and research with it. These terms set
-one condition of reciprocity for those who do: for everyone or for no
-one.
+This is not a restriction on AI, and it never limits people who use the
+Work or who use AI with it. Anyone may study it, research it, and train
+on it, subject to the single reciprocity condition in section 2: those
+freedoms are for everyone or for no one, so an Operator that builds AI
+from open work may not forbid its users from studying, researching, or
+training.
 
 ## 1. Definitions
 
 - **"Work"** means the copyrightable material to which these terms are
-  attached, in whole or in part.
-- **"AI System"** means a machine learning model and the products and
-  services that give access to it.
-- **"AI Development"** means training, fine-tuning, or distilling an AI
-  System, and using the Work as material to research, evaluate, or
-  benchmark AI Systems.
+  attached, in whole or in part, to the extent licensed by the copyright
+  holders adopting them, including any model weights, dataset, or
+  material to the extent it retains protectable expression from the
+  Work.
+- **"AI System"** means a machine learning model together with any
+  product, API, or service that provides access to it.
+- **"AI Development"** means copying, adapting, or extracting from the
+  Work in a manner requiring copyright permission in order to train,
+  fine-tune, distill, research, benchmark, evaluate, or generate
+  training or evaluation data for an AI System. It includes retaining,
+  copying, adapting, or distributing model weights or datasets to the
+  extent they contain or reproduce protectable expression from the Work.
 - **"Operator"** means any person or legal entity that carries out AI
-  Development, together with every entity that controls it, is
-  controlled by it, or is under common control with it.
+  Development (directly or through a contractor or third party acting on
+  its behalf or for its benefit), together with every entity that
+  controls it, is controlled by it, or is under common control with it.
+  Entities so related are a single Operator: the conduct of any of them
+  is the conduct of all. One Operator's breach does not affect an
+  unrelated Operator.
 
 ## 2. The reciprocity condition
 
-An Operator may use the Work for AI Development, provided that it is
-symmetric for as long as it does so or provides an AI System that
-results from it.
+An Operator may use the Work for AI Development, provided — as both a
+condition of this permission and an ongoing obligation of exercising it
+— that it remains symmetric as to every AI System that results from that
+AI Development, or that is derived from, trained with outputs of, or
+evaluated or improved through that AI Development or any such AI System,
+for as long as it carries out that AI Development or provides, directly
+or through another, such an AI System.
 
-a) **For everyone or for no one.** An Operator is symmetric when it does
-   not forbid its users a use of its AI Systems that it allows itself.
-   This covers, in particular, using them for AI research, for training
-   or developing other models, for benchmarking and evaluation, and for
-   safety auditing.
+a) **For everyone or for no one.** An Operator that builds, evaluates,
+   or improves AI from open work may not deny its users those same AI
+   activities. An Operator is symmetric as to an AI System when, in
+   users' use of the access and outputs it provides, it does not forbid
+   — or require prior approval for — studying the AI System, conducting
+   AI research, training, fine-tuning, distilling, or developing other
+   models (including competing ones), benchmarking and evaluation,
+   safety auditing, or publishing the results of those activities.
 
-b) **By any means.** It makes no difference whether the Operator forbids
-   that use through terms of service, license agreements, account
-   policies, or technical measures.
+b) **By any means.** It makes no difference whether that restriction is
+   imposed through terms of service, license agreements, acceptable-use
+   or account policies, pricing that charges more for those activities
+   than for other use of comparable volume, suspending, throttling, or
+   refusing access because of those activities, or technical measures
+   that block or impair them on the access or outputs provided — nor
+   whether it is imposed by the Operator or by anyone it authorizes or
+   supplies to provide the AI System (other than an unrelated third
+   party using weights the Operator has made publicly available without
+   such restrictions).
 
-c) **What does not break symmetry.** A limit that the Operator also
-   observes itself. And safeguards that apply regardless of those
-   purposes, such as rate limits, security measures, and bans on
-   unlawful conduct.
+c) **What does not break symmetry.** These terms do not require
+   publishing model weights or internal infrastructure. Neutral
+   safeguards that apply regardless of the activities in section 2(a) do
+   not break symmetry — such as general rate limits, security and
+   authentication measures, privacy filters, and bans on unlawful
+   conduct — provided they are neither designed to defeat nor applied
+   because of those activities, and that conduct is unlawful
+   independently of the Operator's own terms.
 
 ## 3. What stays free
 
-Using an AI system as a tool to read, search, debug, document, or change
-the Work is not AI Development. These terms bind only Operators, and
-only as to AI Development. Everyone else, and every other use, has the
-base license unchanged.
+Using an AI system as a tool at inference time to read, study, search,
+debug, document, test, or change the Work is not AI Development, unless
+done to generate training or evaluation data for an AI System. Except
+for section 5, these terms bind only Operators, and only as to AI
+Development. Everyone else, and every other use, has the base license
+unchanged.
 
 ## 4. If the condition is not met
 
-An Operator that is not symmetric has no permission to use the Work for
-AI Development. Its other rights under the base license are unaffected,
-and that permission returns from the moment it becomes symmetric.
+An Operator that does not meet section 2 has no permission under these
+terms or the base license for AI Development on the Work; compliance
+with section 2 is a condition of that permission, which terminates
+automatically upon breach, while its other rights under the base license
+remain unaffected. For an Operator's first breach across works of the
+same copyright holders, permission is reinstated automatically if it
+cures the breach — including ceasing to provide any such AI System under
+asymmetric terms — before or within 30 days after receiving notice of
+the violation from a copyright holder by any reasonable means. If
+section 2 is held unenforceable against an Operator, permission for AI
+Development is withheld to the maximum extent permitted by law unless
+the Operator in fact meets section 2.
+
+Where applicable law provides a statutory text-and-data-mining or
+machine-learning exception that applies unless reserved by the
+rightholder (including Article 4 of Directive (EU) 2019/790), the
+adopting copyright holders expressly reserve those rights for any AI
+Development not permitted under section 2.
 
 ## 5. These terms travel with the Work
 
-These terms apply to every copy of the Work, in whole or in part. No one
-may distribute or sublicense the Work free of them.
+These terms apply to, and must accompany, every copy or substantial
+portion of the Work. No one may distribute or sublicense the Work free
+of them. As an exception, you may combine the Work with, or include it
+in, another work licensed under version 3 (or any later version) of the
+GNU Affero General Public License and convey the combined work under the
+terms of that license alone. This exception is not available to an
+Operator, or to anyone acting for it, to avoid section 2.
+
+---
+
+Copyright (C) 2026 rgment-dev. Everyone is permitted to copy and
+distribute verbatim copies of this document, under any file name, but
+changing it is not allowed. This document is not legal advice.
