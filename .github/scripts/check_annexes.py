@@ -1,0 +1,61 @@
+"""Checks the format of every annex, and that a published one never changes."""
+
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+NAME = re.compile(r"ART-(\d+\.\d+)-[A-Z]+(?:-\d\.\d)?\.md")
+WIDTH = 72
+
+
+def git(*args):
+    return subprocess.run(["git", *args], capture_output=True, check=True).stdout
+
+
+def format_problems(path, copyright_line):
+    name = NAME.fullmatch(path.name)
+    if not name:
+        return ["the name is not ART-<version>-<license>.md"], None
+    version = name[1]
+    text = path.read_text(encoding="utf-8")
+    title, *lines = text.splitlines()
+    _, _, footer = text.partition("\n---\n")
+    flat = " ".join(footer.split())
+    problems = []
+    if not title.startswith(f"# AI Reciprocity Terms {version} for "):
+        problems.append(f"the title does not name version {version}")
+    if copyright_line not in flat:
+        problems.append("the copyright line is not the one in LICENSE")
+    if f'"Based on AI Reciprocity Terms {version}, with changes."' not in flat:
+        problems.append(f"the footer does not name version {version}")
+    if not flat.endswith("This document is not legal advice."):
+        problems.append("the footer does not end with the legal advice notice")
+    problems += [f"line {n} is wider than {WIDTH}" for n, line in enumerate(lines, 2) if len(line) > WIDTH]
+    return problems, (version, re.sub(r"not the (Work|Program) that", "not the X that", flat))
+
+
+def published_changes():
+    for tag in git("tag", "--list", "v*").decode().split():
+        for file in git("ls-tree", "-r", "--name-only", tag, "--", "annexes").decode().splitlines():
+            now = Path(file)
+            if not now.is_file() or now.read_bytes() != git("show", f"{tag}:{file}"):
+                yield file, f"published in {tag}, so it cannot change: ship the fix as a new version"
+
+
+def main():
+    copyright_line = next(line for line in Path("LICENSE").read_text(encoding="utf-8").splitlines() if line.startswith("Copyright"))
+    found, footers = [], {}
+    for file in git("ls-files", "annexes").decode().splitlines():
+        problems, footer = format_problems(Path(file), copyright_line)
+        found += [(file, problem) for problem in problems]
+        if footer and footers.setdefault(footer[0], footer[1]) != footer[1]:
+            found.append((file, "the footer differs from the other annexes of its version"))
+    found += published_changes()
+    for file, problem in found:
+        print(f"::error file={file}::{file}: {problem}")
+    return bool(found)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,50 @@
+name: "⚖️ Loophole or wording"
+description: "A way around an annex, or a sentence that says more or less than it should"
+labels: ["wording"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English or Spanish, whichever you prefer. Projects copy the annexes word for word, so a
+        published version never changes: a fix ships as a new version.
+  - type: dropdown
+    id: text
+    attributes:
+      label: "Which text"
+      options:
+        - "Annex for AGPL-3.0"
+        - "Annex for GPL-3.0"
+        - "Annex for MIT, BSD, and ISC"
+        - "The license of the annexes themselves"
+        - "README"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "Version and section (optional)"
+      description: "For an annex. Its version is in the title."
+      placeholder: "1.0, section 2(b)"
+  - type: dropdown
+    id: kind
+    attributes:
+      label: "What is wrong with it"
+      options:
+        - "It leaves a way around the terms"
+        - "It could harm the people who use the work"
+        - "It does not match the license it accompanies"
+        - "It can be read in more than one way"
+        - "It has a typo or a broken reference"
+    validations:
+      required: true
+  - type: textarea
+    id: passage
+    attributes:
+      label: "The passage, and how it can be read"
+      description: "Quote the sentence and explain the reading that worries you. If a law or a ruling supports it, add the link."
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "How you would write it (optional)"
