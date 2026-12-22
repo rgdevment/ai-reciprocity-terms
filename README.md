@@ -2,7 +2,7 @@
 
 **We are not trying to stop artificial intelligence from learning from us. We are trying to stop those who learn from us from forbidding us to learn from them.**
 
-This is an annex/complement to your license, not a standalone license. It is about AI, so it seemed only fair to have several AIs audit it. It took one long night, on the December solstice.
+On the longest night of the year, the December solstice, this annex was born. It is not a standalone license, it only complements yours. And since it is about AI, it seemed only fair to have several AIs audit it.
 
 > **TL;DR:** when a project carries ART:
 >
