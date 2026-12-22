@@ -18,7 +18,7 @@ The trouble starts when whoever built that AI turns around and says: you may not
 
 ART is a small file that answers: then let it be mutual. Open to everyone or closed to everyone, themselves included. It names no one and asks for no money. It only asks that the door work both ways.
 
-And yes, the name is on purpose: all art learns from the art that came before it.
+And yes, the name is on purpose: every artist studies those who came before.
 
 ## Why not MITNC?
 
