@@ -18,6 +18,8 @@ The trouble starts when whoever built that AI turns around and says: you may not
 
 ART is a small file that answers: then let it be mutual. Open to everyone or closed to everyone, themselves included. It names no one and asks for no money. It only asks that the door work both ways.
 
+> **Free software has done this before.** The AGPL exists because running software as a service opened a gap the GPL did not cover. I think AI opened another one. Maybe ART is not the final answer, but I think the question is worth asking.
+
 And yes, the name is on purpose: every artist studies those who came before.
 
 ## Why not MITNC?
