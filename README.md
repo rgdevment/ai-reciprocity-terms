@@ -30,15 +30,21 @@ ART asks the provider to change its conduct, not the user to change tools. It is
 
 | Your license | Annex | What it does |
 | :-- | :-- | :-- |
+| MIT, BSD (2-Clause and 3-Clause), ISC | [ART 1.0 for MIT](annexes/ART-1.0-MIT.md) | Adds the reciprocity condition |
 | AGPL-3.0 | [ART 1.0 for AGPL](annexes/ART-1.0-AGPL-3.0.md) | States how you read the license for AI models |
 | GPL-3.0 | [ART 1.0 for GPL](annexes/ART-1.0-GPL-3.0.md) | The same, except for models that are only served remotely |
-| MIT, BSD (2-Clause and 3-Clause), ISC | [ART 1.0 for MIT](annexes/ART-1.0-MIT.md) | Adds the reciprocity condition |
 
 ## Adopt it
 
 ### 1. Download `ART.md` into the root of your repository
 
 Run the command for your license (in Windows PowerShell 5.1, write `curl.exe`), or copy the file by hand, and keep it unchanged:
+
+#### MIT, BSD (2-Clause or 3-Clause), and ISC
+
+```bash
+curl -fsSL https://rgment.dev/art/mit -o ART.md
+```
 
 #### AGPL-3.0
 
@@ -50,12 +56,6 @@ curl -fsSL https://rgment.dev/art/agpl -o ART.md
 
 ```bash
 curl -fsSL https://rgment.dev/art/gpl -o ART.md
-```
-
-#### MIT, BSD (2-Clause or 3-Clause), and ISC
-
-```bash
-curl -fsSL https://rgment.dev/art/mit -o ART.md
 ```
 
 ### 2. Link it in the license section of your `README.md`
