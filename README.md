@@ -45,19 +45,19 @@ Run the command for your license (in Windows PowerShell 5.1, write `curl.exe`), 
 #### MIT, BSD (2-Clause or 3-Clause), and ISC
 
 ```bash
-curl -fsSL https://rgment.dev/art/mit -o ART.md
+curl -fsSL https://raw.githubusercontent.com/rgment-dev/ai-reciprocity-terms/main/annexes/ART-1.0-MIT.md -o ART.md
 ```
 
 #### AGPL-3.0
 
 ```bash
-curl -fsSL https://rgment.dev/art/agpl -o ART.md
+curl -fsSL https://raw.githubusercontent.com/rgment-dev/ai-reciprocity-terms/main/annexes/ART-1.0-AGPL-3.0.md -o ART.md
 ```
 
 #### GPL-3.0
 
 ```bash
-curl -fsSL https://rgment.dev/art/gpl -o ART.md
+curl -fsSL https://raw.githubusercontent.com/rgment-dev/ai-reciprocity-terms/main/annexes/ART-1.0-GPL-3.0.md -o ART.md
 ```
 
 ### 2. Link it in the license section of your `README.md`

@@ -1,4 +1,4 @@
-"""Checks the format of every annex, and that a published one never changes."""
+"""Checks the format of every annex, and that the terms of a published one never change."""
 
 import re
 import subprocess
@@ -7,6 +7,7 @@ from pathlib import Path
 
 NAME = re.compile(r"ART-(\d+\.\d+)-[A-Z]+(?:-\d\.\d)?\.md")
 COPYRIGHT = re.compile(r"Copyright \(C\) \d{4} The AI Reciprocity Terms Authors ")
+ADDRESS = re.compile(rb"^Original text: https://\S+$", re.MULTILINE)
 WIDTH = 72
 
 
@@ -38,12 +39,17 @@ def format_problems(path):
     return problems, (version, re.sub(r"not the (Work|Program) that", "not the X that", flat))
 
 
+def terms(text):
+    """Where the original is kept is an address, not a term, so it is the one line that may move."""
+    return ADDRESS.sub(b"Original text:", text)
+
+
 def published_changes():
     for tag in git("tag", "--list", "v*").decode().split():
         for file in git("ls-tree", "-r", "--name-only", tag, "--", "annexes").decode().splitlines():
             now = Path(file)
-            if not now.is_file() or now.read_bytes() != git("show", f"{tag}:{file}"):
-                yield file, f"published in {tag}, so it cannot change: ship the fix as a new version"
+            if not now.is_file() or terms(now.read_bytes()) != terms(git("show", f"{tag}:{file}")):
+                yield file, f"its terms were published in {tag}, so they cannot change: ship the fix as a new version"
 
 
 def main():
